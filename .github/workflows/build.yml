@@ -24,7 +24,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: lukka/get-cmake@v4.5.1
-      - uses: lukka/run-vcpkg@v11.6
+      - uses: lukka/run-vcpkg@v11.7
         with:
           vcpkgGitCommitId: a34c873a9717a888f58dc05268dea15592c2f0ff
       - uses: lukka/run-cmake@v10.9
